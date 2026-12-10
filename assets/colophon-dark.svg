@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="64" viewBox="0 0 960 64" role="img" aria-labelledby="title desc">
+  <title id="title">Explore full case studies on mrincer.is-a.dev</title>
+  <desc id="desc">Moss editorial banner linking to Kirk Incer's full engineering case studies and bilingual portfolio.</desc>
+
+  <rect x="0.5" y="0.5" width="959" height="63" fill="#39483b" stroke="#5b6a5d" stroke-width="1"/>
+  <text x="32" y="38" fill="#faf8f4" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="600">Full engineering case studies, architecture notes &amp; bilingual portfolio</text>
+  <line x1="704" y1="16" x2="704" y2="48" stroke="#b7c0b1" stroke-width="1"/>
+  <text x="728" y="37" fill="#efbd7d" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">mrincer.is-a.dev/projects  ↗</text>
+</svg>
